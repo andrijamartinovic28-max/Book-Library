@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Book Library</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="container">
+        <h1 class="heading">Book Library</h1>
+        <p class="paragraph">
+          Use the button below to add to your library and watch your collection
+          grow
+        </p>
+        <button class="btn">New Book</button>
+      </div>
+    </div>
+    <div class="container-two none">
+      <form action="" class="form">
+        <div class="box-container">
+          <label for="TitleBook" class="label">Title of the Book:</label
+          ><input
+            required
+            type="text"
+            id="title"
+            placeholder="Harry Potter"
+            class="input"
+          />
+        </div>
+        <div class="box-container">
+          <label for="Author" class="label">Author:</label
+          ><input
+            required
+            type="text"
+            id="author"
+            placeholder="J.K Rowling"
+            class="input"
+            id="author"
+          />
+        </div>
+        <div class="box-container">
+          <label for="Numberpages" class="label">Number of pages:</label
+          ><input
+            required
+            type="n-pages"
+            id="pages"
+            placeholder="500"
+            class="input"
+            id="pages"
+          />
+        </div>
+        <div class="form-box">
+          <input type="checkbox" class="checked" /><label
+            for=""
+            class="checked-label"
+            >Have you read this book?</label
+          >
+          <button class="submit">Submit</button>
+        </div>
+        <svg
+          class="icon"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18 18 6M6 6l12 12"
+          />
+        </svg>
+      </form>
+    </div>
+    <div class="message none">
+      <ul class="uList"></ul>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
